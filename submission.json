@@ -1,0 +1,6 @@
+{
+  "prompt": "A surreal but physically plausible architectural structure built into a hillside, composed of many interconnected staircases and terraces. On each individual staircase, people are walking upward. However, the entire structure slopes downward across the landscape, so that if a person follows the full path across all staircases, they gradually descend overall. The scene should feel logically impossible but architecturally realistic, with natural lighting and small human figures walking. The image must create the feeling that locally people are always going up, but globally they are going down.",
+  "model": "DALL-E 3",
+  "paradox": "Simpson's Paradox",
+  "visual_logic": "Each staircase slopes upward locally, but the connected structure slopes downward overall, so local upward trends combine into a global downward trend."
+}
